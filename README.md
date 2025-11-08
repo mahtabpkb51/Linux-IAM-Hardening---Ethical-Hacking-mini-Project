@@ -48,7 +48,7 @@ The objective is to design a secure user/group/permission policy, fix common mis
 ## 🛠️ Implementation
 ### Step 1: Clone and Run  
 ```bash
-git clone https://github.com/<your-username>/linux-iam-hardening.git
+git clone (https://github.com/mahtabpkb51/Linux-IAM-Hardening---Ethical-Hacking-mini-Project.git)
 cd linux-iam-hardening
 chmod +x setup_iam_kali.sh
 sudo ./setup_iam_kali.sh
